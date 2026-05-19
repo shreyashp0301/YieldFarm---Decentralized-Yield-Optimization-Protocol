@@ -278,7 +278,6 @@ MIT License — See [LICENSE](LICENSE) for details.
 
 **Shreyash Parmale**  
 Savitribai Phule Pune University (SPPU)  
-Academic Year 2024–25
 
 ---
 
