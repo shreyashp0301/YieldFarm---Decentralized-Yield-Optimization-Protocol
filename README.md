@@ -306,3 +306,5 @@ For questions or issues:
 **Last Updated**: May 2026  
 **Status**: Production-Ready  
 **Version**: 1.0.0
+
+<img width="1899" height="906" alt="Screenshot 2026-05-20 021207" src="https://github.com/user-attachments/assets/baf0bfd0-6d7c-4753-8de8-176dbd15e077" />
